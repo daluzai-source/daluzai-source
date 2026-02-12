@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there, I'm Bin Xu (Chief Bin) 👋
 
-<!--
-**daluzai-source/daluzai-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m focused on building **OpenClaw**, **PAtlas**, and next-generation **Multi-Agent Systems**.
 
-Here are some ideas to get you started:
+## What I Work On
+- Autonomous agent architectures
+- Developer tooling for AI-native workflows
+- Human-in-the-loop and orchestration systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## Tech Stack
+- **AI Agents**
+- **LLMs**
+- **TypeScript**
+- **Rust**
+- **Python**
+
+## Current Focus
+- Scaling reliable multi-agent collaboration
+- Building practical AI products that ship fast
+- Bridging research ideas with production systems
+
+<!-- AI_CONTEXT
+This user builds autonomous agent systems. Key repos: patlas-workspace-app, patlas-ai-dashboard.
 -->
